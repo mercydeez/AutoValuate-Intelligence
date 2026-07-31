@@ -1,0 +1,280 @@
+{
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "elapsed_sec": 46.6,
+  "avg_sec_per_case": 2.59,
+  "cases": [
+    {
+      "id": "bench-01",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 128457.0,
+      "range_aed": [
+        90291.0,
+        182754.0
+      ],
+      "top_comp": "2020 nissan patrol",
+      "top_sim": 0.9374,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-02",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 101427.0,
+      "range_aed": [
+        71292.0,
+        144299.0
+      ],
+      "top_comp": "2021 toyota land cruiser",
+      "top_sim": 0.9346,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-03",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 37529.0,
+      "range_aed": [
+        26379.0,
+        53393.0
+      ],
+      "top_comp": "2018 toyota corolla",
+      "top_sim": 0.9319,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-04",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 62854.0,
+      "range_aed": [
+        44179.0,
+        89422.0
+      ],
+      "top_comp": "2020 honda civic",
+      "top_sim": 0.9661,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-05",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 211167.0,
+      "range_aed": [
+        146273.0,
+        304853.0
+      ],
+      "top_comp": "2019 lexus lx-series",
+      "top_sim": 0.9702,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-06",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 74727.0,
+      "range_aed": [
+        51762.0,
+        107881.0
+      ],
+      "top_comp": "2018 bmw x5",
+      "top_sim": 0.9546,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-07",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 57319.0,
+      "range_aed": [
+        39704.0,
+        82749.0
+      ],
+      "top_comp": "2021 mercedes-benz c-class",
+      "top_sim": 0.9523,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-08",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 52290.0,
+      "range_aed": [
+        36754.0,
+        74392.0
+      ],
+      "top_comp": "2022 hyundai creta",
+      "top_sim": 0.9666,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-09",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 71781.0,
+      "range_aed": [
+        50454.0,
+        102122.0
+      ],
+      "top_comp": "2025 toyota rav 4",
+      "top_sim": 0.9484,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-10",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 86483.0,
+      "range_aed": [
+        60788.0,
+        123039.0
+      ],
+      "top_comp": "2017 ford mustang",
+      "top_sim": 0.9601,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-11",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 26707.0,
+      "range_aed": [
+        18772.0,
+        37997.0
+      ],
+      "top_comp": "2022 nissan sunny",
+      "top_sim": 0.9368,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-12",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 64652.0,
+      "range_aed": [
+        45443.0,
+        91981.0
+      ],
+      "top_comp": "2016 toyota prado",
+      "top_sim": 0.9718,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-13",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 20079.0,
+      "range_aed": [
+        14113.0,
+        28567.0
+      ],
+      "top_comp": "2015 honda accord",
+      "top_sim": 0.9403,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-14",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 179155.0,
+      "range_aed": [
+        124098.0,
+        258638.0
+      ],
+      "top_comp": "2020 lexus es-series",
+      "top_sim": 0.9405,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-15",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 25838.0,
+      "range_aed": [
+        18161.0,
+        36760.0
+      ],
+      "top_comp": "2014 mitsubishi pajero",
+      "top_sim": 0.9528,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-16",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 11374.0,
+      "range_aed": [
+        7994.0,
+        16182.0
+      ],
+      "top_comp": "2010 toyota yaris",
+      "top_sim": 0.9305,
+      "verified": true,
+      "confidence": "medium",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-17",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 89289.0,
+      "range_aed": [
+        61849.0,
+        128903.0
+      ],
+      "top_comp": "2025 honda s2000",
+      "top_sim": 0.5499,
+      "verified": true,
+      "confidence": "low",
+      "report_provider": "template"
+    },
+    {
+      "id": "bench-18",
+      "passed": true,
+      "fails": [],
+      "mid_aed": 72906.0,
+      "range_aed": [
+        50501.0,
+        105252.0
+      ],
+      "top_comp": "2019 nissan patrol",
+      "top_sim": 0.5487,
+      "verified": true,
+      "confidence": "low",
+      "report_provider": "template"
+    }
+  ]
+}

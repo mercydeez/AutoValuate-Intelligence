@@ -1,0 +1,73 @@
+{
+  "queries": 6,
+  "mean_same_make_precision@5": 1.0,
+  "queries_with_exact_model_match": "5/6",
+  "per_query": [
+    {
+      "query": "2019 toyota corolla",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 5,
+      "median_comp_price_aed": 47500,
+      "top": [
+        "2019 toyota corolla 211457.0km AED31000.0",
+        "2018 toyota corolla 171000.0km AED29999.0",
+        "2022 toyota corolla 59000.0km AED47500.0"
+      ]
+    },
+    {
+      "query": "2020 nissan patrol",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 5,
+      "median_comp_price_aed": 98000,
+      "top": [
+        "2020 nissan patrol 82000.0km AED95000.0",
+        "2020 nissan patrol 89000.0km AED98000.0",
+        "2020 nissan patrol 89000.0km AED97000.0"
+      ]
+    },
+    {
+      "query": "2018 mercedes-benz c-class",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 4,
+      "median_comp_price_aed": 89500,
+      "top": [
+        "2018 mercedes-benz s-class 88000.0km AED138000.0",
+        "2021 mercedes-benz c-class 81000.0km AED119999.0",
+        "2020 mercedes-benz c-class 136000.0km AED89500.0"
+      ]
+    },
+    {
+      "query": "2017 ford mustang",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 5,
+      "median_comp_price_aed": 69000,
+      "top": [
+        "2017 ford mustang 110000.0km AED69000.0",
+        "2020 ford mustang 115000.0km AED67000.0",
+        "2017 ford mustang 98306.0km AED109950.0"
+      ]
+    },
+    {
+      "query": "2019 lexus lx",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 0,
+      "median_comp_price_aed": 135000,
+      "top": [
+        "2019 lexus lx-series 134000.0km AED240000.0",
+        "2019 lexus gx-series 127000.0km AED135000.0",
+        "2019 lexus ux-series 28539.0km AED85000.0"
+      ]
+    },
+    {
+      "query": "2020 honda civic",
+      "same_make_precision@5": 1.0,
+      "same_model_count@5": 5,
+      "median_comp_price_aed": 44500,
+      "top": [
+        "2020 honda civic 71000.0km AED44500.0",
+        "2020 honda civic 75000.0km AED32500.0",
+        "2020 honda civic 120000.0km AED47000.0"
+      ]
+    }
+  ]
+}
